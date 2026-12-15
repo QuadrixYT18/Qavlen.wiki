@@ -6,7 +6,7 @@ Qavlen provides optional Kotlin and Java libraries for JVM applications. Platfor
 
 - [Paper quickstart](Paper-Quickstart) builds and installs a Paper plugin from scratch.
 - [Getting Started](Getting-Started) runs a standalone configuration example.
-- [Installation](Installation) explains the Gradle plugin, JitPack BOM, and Maven setup.
+- [Install with the Gradle plugin](Installation#install-with-the-gradle-plugin) is the recommended setup. Manual JitPack and Maven instructions are available on the same page.
 - [Gradle Plugin](Gradle-Plugin) lists selectors, dependency scopes, and tasks.
 
 ## Modules

@@ -3,7 +3,7 @@
 **Getting started**
 
 - [Getting Started](Getting-Started)
-- [Installation](Installation)
+- [Gradle plugin installation](Installation#install-with-the-gradle-plugin)
 - [Examples](Examples)
 
 **Platforms**

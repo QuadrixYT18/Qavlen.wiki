@@ -1,14 +1,16 @@
 # Installation
 
-Use JDK 25 and the Gradle wrapper. The repository uses Gradle 9.9.1. The examples below use `0.6.0`. For development builds, use an [isolated local publication](Examples#independent-consumers).
+Use JDK 25 and the Gradle wrapper. The repository uses Gradle 9.9.1. The examples below use `0.6.2`. For development builds, use an [isolated local publication](Examples#independent-consumers).
 
 ## Install with the Gradle plugin
+
+This is the recommended setup for new Gradle projects. Use the manual instructions below only when you cannot use the plugin.
 
 In `settings.gradle.kts`, apply the plugin at settings level:
 
 ```kotlin
 plugins {
-    id("io.github.quadrixyt18.qavlen") version "0.6.0"
+    id("io.github.quadrixyt18.qavlen") version "0.6.2"
 }
 
 rootProject.name = "example"
@@ -34,7 +36,7 @@ Gradle obtains the Qavlen plugin from the [Gradle Plugin Portal](https://plugins
 
 ## Manual installation
 
-Qavlen libraries resolve from JitPack under `com.github.QuadrixYT18.Qavlen`. Direct library coordinates use the tag `v0.6.0`. The Gradle plugin's own version uses `0.6.0`.
+Qavlen libraries resolve from JitPack under `com.github.QuadrixYT18.Qavlen`. Direct library coordinates use the tag `v0.6.2`. The Gradle plugin's own version uses `0.6.2`.
 
 ### Gradle
 
@@ -55,7 +57,7 @@ Then select libraries in `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation(platform("com.github.QuadrixYT18.Qavlen:qavlen-bom:v0.6.0"))
+    implementation(platform("com.github.QuadrixYT18.Qavlen:qavlen-bom:v0.6.2"))
     implementation("com.github.QuadrixYT18.Qavlen:qavlen-config")
 }
 ```
@@ -76,7 +78,7 @@ Add JitPack and import the BOM through dependency management:
     <dependency>
       <groupId>com.github.QuadrixYT18.Qavlen</groupId>
       <artifactId>qavlen-bom</artifactId>
-      <version>v0.6.0</version>
+      <version>v0.6.2</version>
       <type>pom</type>
       <scope>import</scope>
     </dependency>
