@@ -1,46 +1,26 @@
-- [Home](Home)
+[English](Home#qavlen) · [Deutsch](Home#deutsch)
 
-**Getting started**
+**Start**
+- [Paper quickstart](Paper-Quickstart)
+- [Getting started](Getting-Started)
+- [Installation](Installation)
+- [Gradle plugin](Gradle-Plugin)
 
-- [Getting Started](Getting-Started)
-- [Gradle plugin installation](Installation#install-with-the-gradle-plugin)
-- [Examples](Examples)
+**Libraries**
+- [Core](Core)
+- [Configuration](Configuration)
+- [Commands](Commands)
+- [Storage](Storage)
+- [Networking](Networking)
 
 **Platforms**
-
-- [Paper quickstart](Paper-Quickstart)
 - [Paper and Folia](Paper)
 - [Velocity](Velocity)
 - [JDA](JDA)
-- [Game Framework](Game-Framework)
-- [Inventory and Menus](Inventory-and-Menus)
+- [Game framework](Game-Framework)
+- [Menus](Inventory-and-Menus)
 
-**Modules**
-
-- [Core](Core)
-- [Configuration](Configuration)
-- [Serialization](Serialization)
-- [Language and Localization](Language-and-Localization)
-- [Commands](Commands)
-- [Command Annotations](Annotations)
-- [Brigadier](Brigadier)
-- [Adventure](Adventure)
-- [Storage](Storage)
-- [Caching](Cache)
-- [Redis](Redis)
-- [Networking](Networking)
-- [Scheduling](Scheduler)
-- [Update Checker](Update-Checker)
-
-**Reference**
-
-- [Gradle Plugin](Gradle-Plugin)
-- [Kotlin Usage](Kotlin-Usage)
-- [Java Usage](Java-Usage)
-- [Compatibility](Compatibility)
-- [Migration Guides](Migration-Guides)
+**Guides**
+- [Examples](Examples)
 - [Troubleshooting](Troubleshooting)
-
-**Contributing**
-
-- [Contributing](Contributing)
+- [Migration guides](Migration-Guides)
